@@ -1,14 +1,12 @@
 {
   "functions": {
-    "api/server.mjs": {
+    "api/content.mjs": {
       "includeFiles": "data/**"
     }
   },
   "rewrites": [
-    { "source": "/health", "destination": "/api/server" },
-    { "source": "/api/:path*", "destination": "/api/server" },
-    { "source": "/static/:path*", "destination": "/api/server" },
-    { "source": "/media/:path*", "destination": "/api/server" },
-    { "source": "/((?!api/|health$).*)", "destination": "/index.html" }
+    { "source": "/health", "destination": "/api/health" },
+    { "source": "/static/:path*", "destination": "/api/proxy?prefix=static&path=:path*" },
+    { "source": "/media/:path*", "destination": "/api/proxy?prefix=media&path=:path*" }
   ]
 }
