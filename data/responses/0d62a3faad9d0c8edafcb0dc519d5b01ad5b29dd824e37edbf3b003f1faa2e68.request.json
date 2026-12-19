@@ -1,0 +1,1 @@
+{"operationName":"GetGlobalSettings","query":"query GetGlobalSettings($variants: [GlobalSettingsVariantSelection]) {\n  content: GetGlobalSettings(variants: $variants) {\n    id\n    __typename\n  }\n}","variables":{"variants":["base"]}}

@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/server.mjs": {
+      "includeFiles": "data/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/health", "destination": "/api/server" },
+    { "source": "/api/:path*", "destination": "/api/server" },
+    { "source": "/static/:path*", "destination": "/api/server" },
+    { "source": "/media/:path*", "destination": "/api/server" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

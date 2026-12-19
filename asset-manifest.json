@@ -1,0 +1,587 @@
+[
+  {
+    "path": "public/index.html",
+    "bytes": 7850,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/index.html"
+  },
+  {
+    "path": "public/media/736708a468f1394e6669ec67ced69c824e01d57262bebe28d06e39081377e73c.svg",
+    "bytes": 13862,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/media/736708a468f1394e6669ec67ced69c824e01d57262bebe28d06e39081377e73c.svg"
+  },
+  {
+    "path": "public/media/80c2d48d2e0ea483bfd43ec3605da9503c7bb32605faf70866e37a440f5b1a5e.svg",
+    "bytes": 11965,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/media/80c2d48d2e0ea483bfd43ec3605da9503c7bb32605faf70866e37a440f5b1a5e.svg"
+  },
+  {
+    "path": "public/media/835d7284506f45dcaf67476e86f3554ca25ecbae112548127b51558958cb2aed.svg",
+    "bytes": 12147,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/media/835d7284506f45dcaf67476e86f3554ca25ecbae112548127b51558958cb2aed.svg"
+  },
+  {
+    "path": "public/media/abbfa5a3cba8086181b48c3fbacccdf227849b065c455345ab6d1ebdc68780a9.svg",
+    "bytes": 11491,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/media/abbfa5a3cba8086181b48c3fbacccdf227849b065c455345ab6d1ebdc68780a9.svg"
+  },
+  {
+    "path": "public/media/baca9d59aca4e8a3c61f3d900b51be5ceb9d3b3a319edbdc7560b72ca5788b30.jpg",
+    "bytes": 210299,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/media/baca9d59aca4e8a3c61f3d900b51be5ceb9d3b3a319edbdc7560b72ca5788b30.jpg"
+  },
+  {
+    "path": "public/static/2026-10-12-1808-Scene4-MOfAQ1Vh.js",
+    "bytes": 1319,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-12-1808-Scene4-MOfAQ1Vh.js"
+  },
+  {
+    "path": "public/static/2026-10-14-Scene3-D6c1eTSM.js",
+    "bytes": 2086,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-14-Scene3-D6c1eTSM.js"
+  },
+  {
+    "path": "public/static/2026-10-16-Homepage-CyI5As-p.js",
+    "bytes": 38388,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-16-Homepage-CyI5As-p.js"
+  },
+  {
+    "path": "public/static/2026-10-16-SceneTransition-d4TXsNn3.js",
+    "bytes": 436,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-16-SceneTransition-d4TXsNn3.js"
+  },
+  {
+    "path": "public/static/2026-10-19-CardGen-DvJzRPUd.js",
+    "bytes": 22209,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-19-CardGen-DvJzRPUd.js"
+  },
+  {
+    "path": "public/static/2026-10-19-Scene5-Eo-WmKGv.js",
+    "bytes": 6180,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-19-Scene5-Eo-WmKGv.js"
+  },
+  {
+    "path": "public/static/2026-10-19-Train-bFyJW0pf.js",
+    "bytes": 28163,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/2026-10-19-Train-bFyJW0pf.js"
+  },
+  {
+    "path": "public/static/App-BHHG8yAc.css",
+    "bytes": 7391,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/App-BHHG8yAc.css"
+  },
+  {
+    "path": "public/static/App-CzJwLVNk.js",
+    "bytes": 31037,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/App-CzJwLVNk.js"
+  },
+  {
+    "path": "public/static/GTEestiDisplay-Medium-QwQ8L0hs.woff",
+    "bytes": 71988,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/GTEestiDisplay-Medium-QwQ8L0hs.woff"
+  },
+  {
+    "path": "public/static/GTEestiDisplay-Regular-D_72igG_.woff",
+    "bytes": 69464,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/GTEestiDisplay-Regular-D_72igG_.woff"
+  },
+  {
+    "path": "public/static/GiftCardPage-D4F0mrXU.css",
+    "bytes": 1672,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/GiftCardPage-D4F0mrXU.css"
+  },
+  {
+    "path": "public/static/GiftCardPage-DuE3_BT2.js",
+    "bytes": 25322,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/GiftCardPage-DuE3_BT2.js"
+  },
+  {
+    "path": "public/static/GiftFinderPage-Dhuvqh48.js",
+    "bytes": 24199,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/GiftFinderPage-Dhuvqh48.js"
+  },
+  {
+    "path": "public/static/GiftFinderPage-DssFjusn.css",
+    "bytes": 767,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/GiftFinderPage-DssFjusn.css"
+  },
+  {
+    "path": "public/static/Quarto-Light-8d3S_lRo.woff",
+    "bytes": 38812,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/Quarto-Light-8d3S_lRo.woff"
+  },
+  {
+    "path": "public/static/Quarto-Light-C1IM-Ayj.woff2",
+    "bytes": 29744,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/Quarto-Light-C1IM-Ayj.woff2"
+  },
+  {
+    "path": "public/static/Quarto-Medium-B6Y45x08.woff",
+    "bytes": 38312,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/Quarto-Medium-B6Y45x08.woff"
+  },
+  {
+    "path": "public/static/Quarto-Medium-QtDD0g12.woff2",
+    "bytes": 29232,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/Quarto-Medium-QtDD0g12.woff2"
+  },
+  {
+    "path": "public/static/Quarto-MediumItalic-Dl2mG7b-.woff2",
+    "bytes": 33364,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/Quarto-MediumItalic-Dl2mG7b-.woff2"
+  },
+  {
+    "path": "public/static/Quarto-MediumItalic-pTm9KUTN.woff",
+    "bytes": 43608,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/Quarto-MediumItalic-pTm9KUTN.woff"
+  },
+  {
+    "path": "public/static/app-Bfb4KOu_.css",
+    "bytes": 4680,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/app-Bfb4KOu_.css"
+  },
+  {
+    "path": "public/static/app-C7SveeKd.js",
+    "bytes": 61737,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/app-C7SveeKd.js"
+  },
+  {
+    "path": "public/static/biglietti-CiQG25Ju.glb",
+    "bytes": 971124,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/biglietti-CiQG25Ju.glb"
+  },
+  {
+    "path": "public/static/biglietti.laptop-AWWkrsLu.glb",
+    "bytes": 791524,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/biglietti.laptop-AWWkrsLu.glb"
+  },
+  {
+    "path": "public/static/bindSceneToTheatre-BZqhCyp9.js",
+    "bytes": 11054,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/bindSceneToTheatre-BZqhCyp9.js"
+  },
+  {
+    "path": "public/static/cabine-8lU-BGKJ.glb",
+    "bytes": 4744868,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cabine-8lU-BGKJ.glb"
+  },
+  {
+    "path": "public/static/cabine.laptop-sIKB5WzH.glb",
+    "bytes": 4391928,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cabine.laptop-sIKB5WzH.glb"
+  },
+  {
+    "path": "public/static/card-frame-DJ2qcKpH.webp",
+    "bytes": 53162,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/card-frame-DJ2qcKpH.webp"
+  },
+  {
+    "path": "public/static/cardgen-BPPUf2W0.glb",
+    "bytes": 4176832,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cardgen-BPPUf2W0.glb"
+  },
+  {
+    "path": "public/static/cardgen_4-BFqEuouQ.png",
+    "bytes": 4334,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cardgen_4-BFqEuouQ.png"
+  },
+  {
+    "path": "public/static/cardgen_5-0qa9zXRq.png",
+    "bytes": 4509,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cardgen_5-0qa9zXRq.png"
+  },
+  {
+    "path": "public/static/cms-Cl_-i743.js",
+    "bytes": 481468,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cms-Cl_-i743.js"
+  },
+  {
+    "path": "public/static/cms-DGlZBYCN.css",
+    "bytes": 1608,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/cms-DGlZBYCN.css"
+  },
+  {
+    "path": "public/static/consent-DZjGgiQn.css",
+    "bytes": 2939,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/consent-DZjGgiQn.css"
+  },
+  {
+    "path": "public/static/consent-vSfNvCFp.js",
+    "bytes": 1188372,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/consent-vSfNvCFp.js"
+  },
+  {
+    "path": "public/static/d-adreno-DBTVsHBt.js",
+    "bytes": 1756,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-adreno-DBTVsHBt.js"
+  },
+  {
+    "path": "public/static/d-amd-JUfVVBRO.js",
+    "bytes": 72092,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-amd-JUfVVBRO.js"
+  },
+  {
+    "path": "public/static/d-apple-LWy0Wvfs.js",
+    "bytes": 1068,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-apple-LWy0Wvfs.js"
+  },
+  {
+    "path": "public/static/d-geforce-DfptjkNw.js",
+    "bytes": 48848,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-geforce-DfptjkNw.js"
+  },
+  {
+    "path": "public/static/d-intel-CIcVX90k.js",
+    "bytes": 22583,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-intel-CIcVX90k.js"
+  },
+  {
+    "path": "public/static/d-nvidia-5D6YmfDR.js",
+    "bytes": 74284,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-nvidia-5D6YmfDR.js"
+  },
+  {
+    "path": "public/static/d-radeon-D4KiCYuA.js",
+    "bytes": 64589,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/d-radeon-D4KiCYuA.js"
+  },
+  {
+    "path": "public/static/de-DMIzQTlM.js",
+    "bytes": 4646,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/de-DMIzQTlM.js"
+  },
+  {
+    "path": "public/static/defineProperty-Ct4vv6-H.js",
+    "bytes": 819,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/defineProperty-Ct4vv6-H.js"
+  },
+  {
+    "path": "public/static/dist-C5nTiCnu.js",
+    "bytes": 19080,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/dist-C5nTiCnu.js"
+  },
+  {
+    "path": "public/static/dist-Dr42OWOW.js",
+    "bytes": 103168,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/dist-Dr42OWOW.js"
+  },
+  {
+    "path": "public/static/en-IIy_G04m.js",
+    "bytes": 4466,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/en-IIy_G04m.js"
+  },
+  {
+    "path": "public/static/envelope-back-D4KlN9cb.webp",
+    "bytes": 87836,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/envelope-back-D4KlN9cb.webp"
+  },
+  {
+    "path": "public/static/envelope-front-CZPvZFGb.webp",
+    "bytes": 77646,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/envelope-front-CZPvZFGb.webp"
+  },
+  {
+    "path": "public/static/es-BaNMrtHY.js",
+    "bytes": 4527,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/es-BaNMrtHY.js"
+  },
+  {
+    "path": "public/static/foresta-LymO5jfB.glb",
+    "bytes": 6980048,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/foresta-LymO5jfB.glb"
+  },
+  {
+    "path": "public/static/fr-b3Vqy_Y-.js",
+    "bytes": 4586,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/fr-b3Vqy_Y-.js"
+  },
+  {
+    "path": "public/static/giostra-Tq1kP70F.glb",
+    "bytes": 10454320,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/giostra-Tq1kP70F.glb"
+  },
+  {
+    "path": "public/static/griffin-flight-DaAZe-nT.webm",
+    "bytes": 739348,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/griffin-flight-DaAZe-nT.webm"
+  },
+  {
+    "path": "public/static/i18n-BXPW_gl8.js",
+    "bytes": 61127,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/i18n-BXPW_gl8.js"
+  },
+  {
+    "path": "public/static/it-COy95oKJ.js",
+    "bytes": 4502,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/it-COy95oKJ.js"
+  },
+  {
+    "path": "public/static/ja-D9j7zANH.js",
+    "bytes": 5606,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ja-D9j7zANH.js"
+  },
+  {
+    "path": "public/static/ko-DhQVQgjZ.js",
+    "bytes": 5105,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ko-DhQVQgjZ.js"
+  },
+  {
+    "path": "public/static/logo-full-CUpZsc97.svg",
+    "bytes": 60818,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/logo-full-CUpZsc97.svg"
+  },
+  {
+    "path": "public/static/m-adreno-Dp4afcgd.js",
+    "bytes": 17394,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-adreno-Dp4afcgd.js"
+  },
+  {
+    "path": "public/static/m-apple-DHCA26CN.js",
+    "bytes": 2219,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-apple-DHCA26CN.js"
+  },
+  {
+    "path": "public/static/m-apple-ipad-Cpp4_xOZ.js",
+    "bytes": 2830,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-apple-ipad-Cpp4_xOZ.js"
+  },
+  {
+    "path": "public/static/m-intel-BaKVQPxt.js",
+    "bytes": 3880,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-intel-BaKVQPxt.js"
+  },
+  {
+    "path": "public/static/m-mali-BH7sJRNm.js",
+    "bytes": 12923,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-mali-BH7sJRNm.js"
+  },
+  {
+    "path": "public/static/m-mali-t-BsNioxlk.js",
+    "bytes": 8161,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-mali-t-BsNioxlk.js"
+  },
+  {
+    "path": "public/static/m-nvidia-D8Ol46jn.js",
+    "bytes": 586,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-nvidia-D8Ol46jn.js"
+  },
+  {
+    "path": "public/static/m-powervr-VFkjv250.js",
+    "bytes": 3618,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-powervr-VFkjv250.js"
+  },
+  {
+    "path": "public/static/m-samsung-BM60WPQz.js",
+    "bytes": 379,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/m-samsung-BM60WPQz.js"
+  },
+  {
+    "path": "public/static/main-BAuPE5ur.css",
+    "bytes": 25354,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/main-BAuPE5ur.css"
+  },
+  {
+    "path": "public/static/main-De8DKyyl.js",
+    "bytes": 196433,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/main-De8DKyyl.js"
+  },
+  {
+    "path": "public/static/mobile-detect-za437DeO.js",
+    "bytes": 39534,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/mobile-detect-za437DeO.js"
+  },
+  {
+    "path": "public/static/music-EnsV3RnA.m4a",
+    "bytes": 823088,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/music-EnsV3RnA.m4a"
+  },
+  {
+    "path": "public/static/rolldown-runtime-Dd_uD5pT.js",
+    "bytes": 1106,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/rolldown-runtime-Dd_uD5pT.js"
+  },
+  {
+    "path": "public/static/ru-DavJ3NtU.js",
+    "bytes": 6283,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ru-DavJ3NtU.js"
+  },
+  {
+    "path": "public/static/runtime-core.esm-bundler-G81vWViU.js",
+    "bytes": 85577,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/runtime-core.esm-bundler-G81vWViU.js"
+  },
+  {
+    "path": "public/static/sfx-cabins-camera-Cic71uCZ.m4a",
+    "bytes": 34803,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-cabins-camera-Cic71uCZ.m4a"
+  },
+  {
+    "path": "public/static/sfx-carousel-BVPI4l6q.m4a",
+    "bytes": 38020,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-carousel-BVPI4l6q.m4a"
+  },
+  {
+    "path": "public/static/sfx-chandelier-jeWYvGvV.m4a",
+    "bytes": 29912,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-chandelier-jeWYvGvV.m4a"
+  },
+  {
+    "path": "public/static/sfx-choose-message-s6Yy6rB4.m4a",
+    "bytes": 28655,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-choose-message-s6Yy6rB4.m4a"
+  },
+  {
+    "path": "public/static/sfx-griffin-mOYz4lrH.m4a",
+    "bytes": 148831,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-griffin-mOYz4lrH.m4a"
+  },
+  {
+    "path": "public/static/sfx-init-transition-Z6wod_7Q.m4a",
+    "bytes": 102211,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-init-transition-Z6wod_7Q.m4a"
+  },
+  {
+    "path": "public/static/sfx-inspiration-CqEY5Tad.m4a",
+    "bytes": 67678,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-inspiration-CqEY5Tad.m4a"
+  },
+  {
+    "path": "public/static/sfx-intro-mD88fIdB.m4a",
+    "bytes": 123195,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-intro-mD88fIdB.m4a"
+  },
+  {
+    "path": "public/static/sfx-jingle-a-fairytale-waltz-Cnq2Sw4r.m4a",
+    "bytes": 140543,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-jingle-a-fairytale-waltz-Cnq2Sw4r.m4a"
+  },
+  {
+    "path": "public/static/sfx-jingle-a-festive-tune-K8Mb6OCZ.m4a",
+    "bytes": 132255,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-jingle-a-festive-tune-K8Mb6OCZ.m4a"
+  },
+  {
+    "path": "public/static/sfx-jingle-a-timeless-classic-BCx0I3-f.m4a",
+    "bytes": 109463,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-jingle-a-timeless-classic-BCx0I3-f.m4a"
+  },
+  {
+    "path": "public/static/sfx-product-reveal-Rbrm6Zb-.m4a",
+    "bytes": 70707,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-product-reveal-Rbrm6Zb-.m4a"
+  },
+  {
+    "path": "public/static/sfx-question-transition-CJqXwOOP.m4a",
+    "bytes": 74930,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-question-transition-CJqXwOOP.m4a"
+  },
+  {
+    "path": "public/static/sfx-solomeo-focus-CJ5z8LHv.m4a",
+    "bytes": 140198,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-solomeo-focus-CJ5z8LHv.m4a"
+  },
+  {
+    "path": "public/static/sfx-tickets-in-CtbJWYRT.m4a",
+    "bytes": 43504,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-tickets-in-CtbJWYRT.m4a"
+  },
+  {
+    "path": "public/static/sfx-tickets-out-BqKThVYz.m4a",
+    "bytes": 39706,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-tickets-out-BqKThVYz.m4a"
+  },
+  {
+    "path": "public/static/sfx-write-message-Cy6sQLcm.m4a",
+    "bytes": 7904,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-write-message-Cy6sQLcm.m4a"
+  },
+  {
+    "path": "public/static/sfx-your-card-CZ4i_DvR.m4a",
+    "bytes": 34526,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/sfx-your-card-CZ4i_DvR.m4a"
+  },
+  {
+    "path": "public/static/ticket-gold-Dx3ct0N5.webp",
+    "bytes": 496798,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ticket-gold-Dx3ct0N5.webp"
+  },
+  {
+    "path": "public/static/ticket-gold.mobile-a126vr9v.webp",
+    "bytes": 200452,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ticket-gold.mobile-a126vr9v.webp"
+  },
+  {
+    "path": "public/static/ticket-paper-BpvZjp1j.webp",
+    "bytes": 254162,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ticket-paper-BpvZjp1j.webp"
+  },
+  {
+    "path": "public/static/ticket-paper.mobile-ByfLfGJ8.webp",
+    "bytes": 90990,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/ticket-paper.mobile-ByfLfGJ8.webp"
+  },
+  {
+    "path": "public/static/train-D2fvhoGL.glb",
+    "bytes": 5464520,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/train-D2fvhoGL.glb"
+  },
+  {
+    "path": "public/static/train.laptop-DCEVDbFD.glb",
+    "bytes": 5379144,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/train.laptop-DCEVDbFD.glb"
+  },
+  {
+    "path": "public/static/translations-Bh1bc2X6.js",
+    "bytes": 4188,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/translations-Bh1bc2X6.js"
+  },
+  {
+    "path": "public/static/urql-client-BZ3c54al.js",
+    "bytes": 23245,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/urql-client-BZ3c54al.js"
+  },
+  {
+    "path": "public/static/urql-vue-I0x8xK32.js",
+    "bytes": 30388,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/urql-vue-I0x8xK32.js"
+  },
+  {
+    "path": "public/static/useQueryVariables-CDpkBrfW.css",
+    "bytes": 2439,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/useQueryVariables-CDpkBrfW.css"
+  },
+  {
+    "path": "public/static/useQueryVariables-Dw-f0MYU.js",
+    "bytes": 109571,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/useQueryVariables-Dw-f0MYU.js"
+  },
+  {
+    "path": "public/static/useTheatre-DsTvxVHX.js",
+    "bytes": 559,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/useTheatre-DsTvxVHX.js"
+  },
+  {
+    "path": "public/static/vignetting-4KORmiqN.webp",
+    "bytes": 335944,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/vignetting-4KORmiqN.webp"
+  },
+  {
+    "path": "public/static/vignetting-fvAgR1-P.avif",
+    "bytes": 92220,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/vignetting-fvAgR1-P.avif"
+  },
+  {
+    "path": "public/static/zhs-BwmXHhgF.js",
+    "bytes": 4643,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/zhs-BwmXHhgF.js"
+  },
+  {
+    "path": "public/static/zht-B-nhxAhN.js",
+    "bytes": 4586,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/zht-B-nhxAhN.js"
+  },
+  {
+    "path": "public/static/zht2-BiDUXPxJ.js",
+    "bytes": 4563,
+    "source": "https://d3m0q7z5oju837.cloudfront.net/static/zht2-BiDUXPxJ.js"
+  }
+]

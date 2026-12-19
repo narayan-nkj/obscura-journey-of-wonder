@@ -1,0 +1,2 @@
+var e={Train:{staticOverrides:{byObject:{Sequence:{fps:120,mouseFollow:{enabled:!1}},Camera:{parallaxStrength:1,lookAt:{enabled:!1}}}}}},t=`0.4.0`,n=[`seed-300c9bc8349cac3e0465f7ae481b6262727c873ae4eb33aadac797ed1c6839ac`,`w0db5mi8dk`],r={sheetsById:e,definitionVersion:t,revisionHistory:n};export{r as default,t as definitionVersion,n as revisionHistory,e as sheetsById};
+//# sourceMappingURL=2026-10-16-SceneTransition-d4TXsNn3.js.map

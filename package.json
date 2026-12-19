@@ -1,0 +1,9 @@
+{
+  "name": "journey-of-wonder-local-recreation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local reconstruction of the public A Journey of Wonder frontend with cached assets and read-only content access.",
+  "scripts": {"start": "node server.mjs", "dev": "node server.mjs", "hydrate": "python3 scripts/hydrate.py"},
+  "engines": {"node": ">=20"}
+}

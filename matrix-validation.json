@@ -1,0 +1,8 @@
+{
+  "matrixRows": 81,
+  "distinctCombinations": 81,
+  "productCountDistribution": {
+    "3": 54,
+    "1": 27
+  }
+}

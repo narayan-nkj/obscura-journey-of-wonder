@@ -1,0 +1,2 @@
+import{_ as e}from"./consent-vSfNvCFp.js";import{t}from"./dist-Dr42OWOW.js";var n=t(),r=(0,n.createRafDriver)({name:`gifting`}),i={sheetsById:{},definitionVersion:`0.4.0`,revisionHistory:[`unauthored`]},a=new Map;async function o(e){return(await e.state?.())?.default??i}async function s(t){let r=await o(t),i=(0,n.getProject)(t.project,{state:r});return{sheet:i.sheet(e),ready:i.ready,state:r}}function c(e){let t=a.get(e.project);return t||(t=s(e),a.set(e.project,t)),t}export{r as rafDriver,c as useTheatre};
+//# sourceMappingURL=useTheatre-DsTvxVHX.js.map
